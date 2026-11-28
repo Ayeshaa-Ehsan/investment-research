@@ -1,0 +1,1409 @@
+{
+ "schema": 1,
+ "generated_at": "2026-11-28T09:30:00+05:00",
+ "market_date": "2026-11-27",
+ "kind": "daily",
+ "shariah_only": true,
+ "investor_profile": "Cautious, diversification first, Shariah-compliant only",
+ "disclaimer": "Research for information, not personalised financial advice. Every figure links to its source and date; prices change. Decide for yourself or with a licensed adviser.",
+ "summary": [
+  {
+   "type": "fact",
+   "text": "KMI-30 closed Friday at 256,704.92 (-0.34%); KSE-100 at 177,663.89 (-0.22%), up 281 points for the week.",
+   "sources": [
+    {
+     "title": "Capitalist.pk: KMI 30 Index",
+     "url": "https://capitalist.pk/indexes/KMI30",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Business Recorder: KSE-100 falls nearly 400 points",
+     "url": "https://www.brecorder.com/news/40451001/psx-kse-100-falls-nearly-400-points-on-volatile-trading",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Express Tribune: PSX sheds 397 points amid profit-taking",
+     "url": "https://tribune.com.pk/story/2642672/psx-sheds-397-points-amid-profit-taking",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "type": "fact",
+   "text": "SBP raised the policy rate to 12% (decided 26 Oct, effective 27 Oct); next decision 14 December 2026. October CPI inflation was 9.6%.",
+   "sources": [
+    {
+     "title": "State Bank of Pakistan: Monetary Policy",
+     "url": "https://www.sbp.org.pk/m_policy/mp-deci-imp.asp",
+     "date": "2026-10-27"
+    },
+    {
+     "title": "State Bank of Pakistan: MPC advance calendar",
+     "url": "https://www.sbp.org.pk/our-operations/monetary-policy/monetary-policy",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "Mettis Global: October inflation falls to 9.6%",
+     "url": "https://mettisglobal.news/October-inflation-falls-to-64719",
+     "date": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "type": "analysis",
+   "text": "Safe Shariah options now pay more than inflation: Sarwa Islamic Savings 12.04% and the latest 1-year Ijarah Sukuk 12.43% vs 9.6% October inflation — 2.44–2.83 points more before tax. After tax the margin is much thinner, so treat these as protecting your money rather than growing it fast.",
+   "sources": [
+    {
+     "title": "ProPakistani: New profit rates for National Savings schemes",
+     "url": "https://propakistani.pk/2026/11/18/new-profit-rates-announced-for-several-national-savings-schemes/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "ProPakistani: Latest PSX Sukuk auction falls short of target",
+     "url": "https://propakistani.pk/2026/11/12/latest-psx-sukuk-auction-falls-short-of-govt-target/",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Mettis Global: October inflation falls to 9.6%",
+     "url": "https://mettisglobal.news/October-inflation-falls-to-64719",
+     "date": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "text": "For a cautious investor this week: build the safe core first and add to shares gradually. No short-term trade meets our evidence bar right now.",
+   "sources": []
+  }
+ ],
+ "market": [
+  {
+   "key": "kmi30",
+   "label": "KMI-30",
+   "value": 256704.92,
+   "change_pct": -0.34,
+   "as_of": "2026-11-27",
+   "unit": "pts",
+   "verified": true,
+   "sources": [
+    {
+     "title": "Capitalist.pk: KMI 30 Index",
+     "url": "https://capitalist.pk/indexes/KMI30",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "StockPulse: KMI 30 Index",
+     "url": "https://stockpulse.pk/indexes/kmi30",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "key": "kse100",
+   "label": "KSE-100",
+   "value": 177663.89,
+   "change_pct": -0.22,
+   "as_of": "2026-11-27",
+   "unit": "pts",
+   "verified": true,
+   "sources": [
+    {
+     "title": "Business Recorder: KSE-100 falls nearly 400 points",
+     "url": "https://www.brecorder.com/news/40451001/psx-kse-100-falls-nearly-400-points-on-volatile-trading",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Express Tribune: PSX sheds 397 points amid profit-taking",
+     "url": "https://tribune.com.pk/story/2642672/psx-sheds-397-points-amid-profit-taking",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "key": "policy",
+   "label": "SBP policy rate",
+   "value": 12.0,
+   "as_of": "2026-10-27",
+   "unit": "%",
+   "verified": true,
+   "note": "+0.50, decided 26 Oct; next MPC 14 Dec 2026",
+   "sources": [
+    {
+     "title": "State Bank of Pakistan: Monetary Policy",
+     "url": "https://www.sbp.org.pk/m_policy/mp-deci-imp.asp",
+     "date": "2026-10-27"
+    },
+    {
+     "title": "State Bank of Pakistan: MPC advance calendar",
+     "url": "https://www.sbp.org.pk/our-operations/monetary-policy/monetary-policy",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "key": "cpi",
+   "label": "CPI inflation (Oct)",
+   "value": 9.6,
+   "as_of": "2026-10-31",
+   "unit": "%",
+   "verified": true,
+   "note": "Weekly SPI 9.49% YoY (week to 26 Nov)",
+   "sources": [
+    {
+     "title": "Mettis Global: October inflation falls to 9.6%",
+     "url": "https://mettisglobal.news/October-inflation-falls-to-64719",
+     "date": "2026-11-02"
+    },
+    {
+     "title": "Trading Economics: Pakistan inflation eases for 3rd month",
+     "url": "https://tradingeconomics.com/pakistan/inflation-cpi/news/597277",
+     "date": "2026-11-02"
+    },
+    {
+     "title": "Express Tribune: SPI inflation moderates to single digits",
+     "url": "https://tribune.com.pk/story/2642703/spi-inflation-moderates-to-single-digits",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "key": "usdpkr",
+   "label": "USD/PKR interbank",
+   "value": 276.45,
+   "as_of": "2026-11-26",
+   "unit": "PKR",
+   "verified": false,
+   "note": "Thursday close; Friday close not confirmed by two sources",
+   "sources": [
+    {
+     "title": "Business Recorder: Rupee records gain against US dollar",
+     "url": "https://www.brecorder.com/news/40450863/intra-day-update-rupee-records-gain-against-us-dollar",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "key": "gold",
+   "label": "Gold 24K per tola (APGJSA)",
+   "value": 390136,
+   "change_pct": 3.04,
+   "as_of": "2026-11-27",
+   "unit": "PKR",
+   "verified": true,
+   "note": "Official APGJSA rate. The Karachi Sarafa board quoted Rs395,500 (1.37% higher) and moved less that day — dealer prices vary",
+   "sources": [
+    {
+     "title": "Investify (Business Recorder): Gold rate Rs390,136 per tola",
+     "url": "https://www.investify.pk/news/100000163094/gold-rate-in-pakistan-today-friday-27-november-rs390-136-per-tola",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Daily Pakistan: Per tola gold rate jumps to Rs390,136",
+     "url": "https://en.dailypakistan.com.pk/27-Nov-2026/per-tola-gold-rate-in-pakistan-jumps-to-rs390136-check-new-rate-list",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Investify: Gold rate in Karachi today (Sarafa board)",
+     "url": "https://www.investify.pk/gold-rate-in-karachi",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "key": "gis1y",
+   "label": "Ijarah Sukuk 1-yr (last auction)",
+   "value": 12.43,
+   "as_of": "2026-11-11",
+   "unit": "%",
+   "verified": true,
+   "sources": [
+    {
+     "title": "ProPakistani: Latest PSX Sukuk auction falls short of target",
+     "url": "https://propakistani.pk/2026/11/12/latest-psx-sukuk-auction-falls-short-of-govt-target/",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Pakera: Ijara Sukuk auction result 11 November 2026",
+     "url": "https://pakera.pk/gop-ijara-sukuk-auction-result-11-november-2026-cut-off-yields/",
+     "date": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "key": "sisa",
+   "label": "Sarwa Islamic Savings",
+   "value": 12.04,
+   "as_of": "2026-11-18",
+   "unit": "%",
+   "verified": true,
+   "sources": [
+    {
+     "title": "ProPakistani: New profit rates for National Savings schemes",
+     "url": "https://propakistani.pk/2026/11/18/new-profit-rates-announced-for-several-national-savings-schemes/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Minute Mirror: National Savings revises profit rates",
+     "url": "https://minutemirror.com.pk/national-savings-revises-profit-rates-on-multiple-savings-schemes-662172/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "key": "brent",
+   "label": "Brent crude (approx.)",
+   "value": 96.4,
+   "as_of": "2026-11-27",
+   "unit": "USD",
+   "verified": true,
+   "note": "Intraday, near the month's high",
+   "sources": [
+    {
+     "title": "Oil & Gas Middle East: Iran says two tankers hit mines; Brent $96.37",
+     "url": "https://www.oilandgasmiddleeast.com/news/hormuz-iran-says-2-ships-hit-mines",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "CNBC: Brent trades near month's high as Mideast conflict threatens supply",
+     "url": "https://www.cnbc.com/amp/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
+     "date": "2026-11-27"
+    }
+   ]
+  }
+ ],
+ "compare": [
+  {
+   "asset": "Sarwa Islamic Savings Account (National Savings)",
+   "return_pct": 12.04,
+   "real_pct": 2.44,
+   "risk": "Very low (government)",
+   "liquidity": "High",
+   "note": "before tax",
+   "shariah": "Yes — Rafa National Savings window",
+   "sources": [
+    {
+     "title": "ProPakistani: New profit rates for National Savings schemes",
+     "url": "https://propakistani.pk/2026/11/18/new-profit-rates-announced-for-several-national-savings-schemes/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "National Savings: Shariah compliant products (Rafa National Savings)",
+     "url": "https://savings.gov.pk/shariah-compliant-product/",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "asset": "Sarwa Islamic Term Account 1 / 3 / 5 yr",
+   "return_pct": 12.04,
+   "return_text": "12.04% / 11.98% / 12.12%",
+   "risk": "Very low (government)",
+   "liquidity": "Locked for term",
+   "shariah": "Yes",
+   "sources": [
+    {
+     "title": "Minute Mirror: National Savings revises profit rates",
+     "url": "https://minutemirror.com.pk/national-savings-revises-profit-rates-on-multiple-savings-schemes-662172/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "asset": "GoP Ijarah Sukuk 1-yr (PSX auction)",
+   "return_pct": 12.43,
+   "real_pct": 2.83,
+   "risk": "Very low (government); price moves if sold early",
+   "liquidity": "Medium — via broker, min Rs5,000",
+   "shariah": "Yes",
+   "sources": [
+    {
+     "title": "ProPakistani: Latest PSX Sukuk auction falls short of target",
+     "url": "https://propakistani.pk/2026/11/12/latest-psx-sukuk-auction-falls-short-of-govt-target/",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "PSX Knowledge Center: GoP Ijarah Sukuk access",
+     "url": "https://knowledgecenter.psx.com.pk/blogs/gop-ijarah-sukuk-gis-enhancing-access-through-the-capital-market",
+     "date": "2026"
+    }
+   ]
+  },
+  {
+   "asset": "Islamic money market fund (e.g. Meezan Rozana Amdani)",
+   "return_pct": 10.2,
+   "real_pct": 0.6,
+   "return_text": "~10.2% last month annualised (fund report: 10.16%); fee 1.1%",
+   "risk": "Low",
+   "liquidity": "Very high (daily)",
+   "shariah": "Yes",
+   "sources": [
+    {
+     "title": "Sarmaaya: Meezan Rozana Amdani Fund",
+     "url": "https://sarmaaya.pk/mutual-funds/5385b72f-44fe-4f98-bee3-0f275a05b148",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "Meezan Rozana Amdani Fund — fund manager report (Oct 2026)",
+     "url": "https://fundbazaarglobal.com/uploads/pdfs/Meezan_Rozana_Amdani_Fund.pdf",
+     "date": "2026-10-31"
+    }
+   ]
+  },
+  {
+   "asset": "KMI-30 shares (index)",
+   "return_text": "-4.75% from its 52-week high; no fixed return",
+   "risk": "High — can fall 20%+ in a year",
+   "liquidity": "High",
+   "shariah": "Yes — screened",
+   "sources": [
+    {
+     "title": "Capitalist.pk: KMI 30 Index",
+     "url": "https://capitalist.pk/indexes/KMI30",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "asset": "Gold (physical, 24K)",
+   "return_text": "Rs390,136/tola, +3.04% on Friday",
+   "risk": "Medium — swings with world prices and the rupee",
+   "liquidity": "Medium — dealer buy/sell gap",
+   "shariah": "Yes for physical hand-to-hand purchase",
+   "sources": [
+    {
+     "title": "Investify (Business Recorder): Gold rate Rs390,136 per tola",
+     "url": "https://www.investify.pk/news/100000163094/gold-rate-in-pakistan-today-friday-27-november-rs390-136-per-tola",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Investify (Business Recorder): Gold price jumps Rs11,500 per tola",
+     "url": "https://www.investify.pk/news/100000163093/gold-price-in-pakistan-jumps-rs11-500-per-tola",
+     "date": "2026-11-27"
+    }
+   ]
+  }
+ ],
+ "allocation": {
+  "type": "view",
+  "for": "Cautious, Shariah-only, after an emergency fund of 3–6 months' expenses",
+  "split": [
+   {
+    "bucket": "Safe core",
+    "pct": "60–70%",
+    "what": "Sarwa Islamic accounts, Ijarah Sukuk, Islamic money market/income funds"
+   },
+   {
+    "bucket": "Growth",
+    "pct": "20–30%",
+    "what": "Mostly a KMI-30 index or Islamic equity fund; single stocks max ~5% each"
+   },
+   {
+    "bucket": "Gold",
+    "pct": "5–10%",
+    "what": "Physical 24K from a reputable dealer, bought in steps"
+   }
+  ],
+  "why": "Safe Shariah instruments currently beat inflation by ~2.44 points, so there is little need to take big risks for return. Shares look cheap (brokers cite a forward P/E around 6.3x) but Middle East tensions and a rate-hiking central bank make sudden drops likely, so add gradually.",
+  "sources": [
+   {
+    "title": "ProPakistani: New profit rates for National Savings schemes",
+    "url": "https://propakistani.pk/2026/11/18/new-profit-rates-announced-for-several-national-savings-schemes/",
+    "date": "2026-11-18"
+   },
+   {
+    "title": "Mettis Global: October inflation falls to 9.6%",
+    "url": "https://mettisglobal.news/October-inflation-falls-to-64719",
+    "date": "2026-11-02"
+   },
+   {
+    "title": "Eurasia Review: PSX witnesses volatility but closes the week flat",
+    "url": "https://www.eurasiareview.com/21112026-psx-witnesses-volatility-but-closes-the-week-flat-oped/",
+    "date": "2026-11-21"
+   },
+   {
+    "title": "Mettis Global: Half a point, and a longer road to target",
+    "url": "https://mettisglobal.news/Half-a-point-and-a-longer-road-to-target-64542",
+    "date": "2026-10-27"
+   }
+  ]
+ },
+ "ideas": [
+  {
+   "id": "L-SAFE-1",
+   "horizon": "long",
+   "asset": "savings",
+   "name": "Sarwa Islamic Savings / 1-yr Term Account",
+   "action": "consider",
+   "risk": "low",
+   "confidence": "high",
+   "time": "Ongoing / 12 months",
+   "thesis": [
+    {
+     "type": "fact",
+     "text": "Expected profit 12.04% (SISA) and 12.04% (1-yr SITA) from 18 Nov 2026.",
+     "sources": [
+      {
+       "title": "ProPakistani: New profit rates for National Savings schemes",
+       "url": "https://propakistani.pk/2026/11/18/new-profit-rates-announced-for-several-national-savings-schemes/",
+       "date": "2026-11-18"
+      },
+      {
+       "title": "Minute Mirror: National Savings revises profit rates",
+       "url": "https://minutemirror.com.pk/national-savings-revises-profit-rates-on-multiple-savings-schemes-662172/",
+       "date": "2026-11-18"
+      }
+     ]
+    },
+    {
+     "type": "fact",
+     "text": "Offered through Rafa National Savings, the Shariah window of National Savings, under a Shariah board.",
+     "sources": [
+      {
+       "title": "National Savings: Shariah compliant products (Rafa National Savings)",
+       "url": "https://savings.gov.pk/shariah-compliant-product/",
+       "date": "2026"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "That is about 2.44 points above October inflation of 9.6%.",
+     "sources": [
+      {
+       "title": "Mettis Global: October inflation falls to 9.6%",
+       "url": "https://mettisglobal.news/October-inflation-falls-to-64719",
+       "date": "2026-11-02"
+      }
+     ]
+    }
+   ],
+   "against": [
+    {
+     "type": "fact",
+     "text": "Rates are 'expected' and revised often: SISA paid 9.96% in January 2026.",
+     "sources": [
+      {
+       "title": "The Asian Mirror: CDNS updates profit rates (Jan 2026)",
+       "url": "https://theasianmirror.com/top-stories/76342/cdns-updates-profit-rates-for-defence-behbood-and-sarwa-savings-schemes/",
+       "date": "2026-01-05"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "If SBP cuts rates later, these returns will likely fall too.",
+     "sources": []
+    },
+    {
+     "type": "analysis",
+     "text": "Profit is taxed at source, so your real (after-inflation) gain is far smaller than the headline gap — and November inflation is forecast at 9.3–10%, which could shrink it further.",
+     "sources": [
+      {
+       "title": "Minute Mirror: November inflation projected to hit 9.8%",
+       "url": "https://minutemirror.com.pk/november-inflation-projected-to-hit-9-8-as-food-prices-surge-665318/",
+       "date": "2026-11-25"
+      },
+      {
+       "title": "Trade Chronicle: Inflation likely to rise to 9.3pc in Nov (AHL)",
+       "url": "https://tradechronicle.com/inflation-likely-to-rise-to-9-3pc-in-nov-on-food-housing-costs-ahl-research/",
+       "date": "2026-11-26"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L-SAFE-2",
+   "horizon": "long",
+   "asset": "sukuk",
+   "name": "GoP Ijarah Sukuk (via PSX auction)",
+   "action": "consider",
+   "risk": "low",
+   "confidence": "high",
+   "time": "3 months – 5 years",
+   "thesis": [
+    {
+     "type": "fact",
+     "text": "The 11 Nov auction cleared the 1-year sukuk at 12.43% (6-month 12.2995%, 3-month 12.139%).",
+     "sources": [
+      {
+       "title": "ProPakistani: Latest PSX Sukuk auction falls short of target",
+       "url": "https://propakistani.pk/2026/11/12/latest-psx-sukuk-auction-falls-short-of-govt-target/",
+       "date": "2026-11-12"
+      },
+      {
+       "title": "Pakera: Ijara Sukuk auction result 11 November 2026",
+       "url": "https://pakera.pk/gop-ijara-sukuk-auction-result-11-november-2026-cut-off-yields/",
+       "date": "2026-11-19"
+      }
+     ]
+    },
+    {
+     "type": "fact",
+     "text": "Individuals can bid through a registered broker; minimum Rs5,000.",
+     "sources": [
+      {
+       "title": "PSX Knowledge Center: GoP Ijarah Sukuk access",
+       "url": "https://knowledgecenter.psx.com.pk/blogs/gop-ijarah-sukuk-gis-enhancing-access-through-the-capital-market",
+       "date": "2026"
+      }
+     ]
+    }
+   ],
+   "against": [
+    {
+     "type": "analysis",
+     "text": "Needs a brokerage/CDS account. If sold before maturity, the price can be lower than you paid if rates rise.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "id": "L-CASH-1",
+   "horizon": "long",
+   "asset": "fund",
+   "name": "Islamic money market fund (emergency money)",
+   "action": "consider",
+   "risk": "low",
+   "confidence": "high",
+   "time": "Any",
+   "thesis": [
+    {
+     "type": "fact",
+     "text": "Meezan Rozana Amdani returned about 10.2% annualised over the last month and 9.94% over a year; management fee 1.1%.",
+     "sources": [
+      {
+       "title": "Sarmaaya: Meezan Rozana Amdani Fund",
+       "url": "https://sarmaaya.pk/mutual-funds/5385b72f-44fe-4f98-bee3-0f275a05b148",
+       "date": "2026-11-26"
+      }
+     ]
+    },
+    {
+     "type": "fact",
+     "text": "Its fund manager reported 10.16% annualised for October.",
+     "sources": [
+      {
+       "title": "Meezan Rozana Amdani Fund — fund manager report (Oct 2026)",
+       "url": "https://fundbazaarglobal.com/uploads/pdfs/Meezan_Rozana_Amdani_Fund.pdf",
+       "date": "2026-10-31"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "Daily access makes it the right home for an emergency fund, even though it pays slightly less than Sarwa accounts right now.",
+     "sources": []
+    }
+   ],
+   "against": [
+    {
+     "type": "fact",
+     "text": "Fees differ widely between Islamic money market funds; compare before choosing.",
+     "sources": [
+      {
+       "title": "HalalWallet: Islamic money market funds in Pakistan (2026)",
+       "url": "https://www.halalwallet.pk/blog/islamic-money-market-funds-pakistan-2026",
+       "date": "2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L-GROW-1",
+   "horizon": "long",
+   "asset": "fund",
+   "name": "KMI-30 index / Islamic equity fund (growth core)",
+   "action": "consider-gradually",
+   "risk": "high",
+   "confidence": "medium",
+   "time": "3+ years",
+   "thesis": [
+    {
+     "type": "fact",
+     "text": "KMI-30 closed at 256,704.92, 4.75% below its 52-week high of 269,497.03.",
+     "sources": [
+      {
+       "title": "Capitalist.pk: KMI 30 Index",
+       "url": "https://capitalist.pk/indexes/KMI30",
+       "date": "2026-11-27"
+      }
+     ]
+    },
+    {
+     "type": "fact",
+     "text": "AKD Securities puts the market's forward P/E at about 6.3x.",
+     "sources": [
+      {
+       "title": "Eurasia Review: PSX witnesses volatility but closes the week flat",
+       "url": "https://www.eurasiareview.com/21112026-psx-witnesses-volatility-but-closes-the-week-flat-oped/",
+       "date": "2026-11-21"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "A fund spreads your money across ~30 Shariah-screened companies, which suits a diversification-first goal better than picking a few stocks.",
+     "sources": []
+    }
+   ],
+   "against": [
+    {
+     "type": "fact",
+     "text": "SBP raised rates by 150bps in two steps in 2026 because of the Middle East conflict and oil prices.",
+     "sources": [
+      {
+       "title": "Mettis Global: Half a point, and a longer road to target",
+       "url": "https://mettisglobal.news/Half-a-point-and-a-longer-road-to-target-64542",
+       "date": "2026-10-27"
+      }
+     ]
+    },
+    {
+     "type": "fact",
+     "text": "The PSX gained 7.3% in November up to 25 Nov (Bloomberg data).",
+     "sources": [
+      {
+       "title": "Business Recorder: KSE-100 falls nearly 400 points",
+       "url": "https://www.brecorder.com/news/40451001/psx-kse-100-falls-nearly-400-points-on-volatile-trading",
+       "date": "2026-11-27"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "After a run like that, buying in monthly steps reduces the risk of buying at a short-term peak.",
+     "sources": []
+    },
+    {
+     "type": "fact",
+     "text": "Fees matter: one large Islamic equity fund charges 3% a year plus a 2% entry load.",
+     "sources": [
+      {
+       "title": "HalalWallet: Al Meezan Investments review",
+       "url": "https://www.halalwallet.pk/providers/al-meezan",
+       "date": "2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L-OGDC",
+   "horizon": "long",
+   "asset": "stock",
+   "ticker": "OGDC",
+   "name": "Oil & Gas Development Co.",
+   "action": "consider-small",
+   "risk": "medium",
+   "confidence": "medium",
+   "time": "1–3 years",
+   "price_at_call": 310.02,
+   "price_date": "2026-11-27",
+   "thesis": [
+    {
+     "type": "fact",
+     "text": "Q1 FY27 profit rose 53% to Rs58.5bn; EPS Rs13.6; dividend Rs5 (record first-quarter payout).",
+     "sources": [
+      {
+       "title": "Business Recorder: OGDCL profit surges 53% in September quarter",
+       "url": "https://www.brecorder.com/news/40446675/ogdcl-profit-surges-53-to-rs585bn-in-september-quarter",
+       "date": "2026-10-30"
+      },
+      {
+       "title": "ProPakistani: OGDC profit surges 53%, cash reserve record high",
+       "url": "https://propakistani.pk/2026/10/30/ogdc-profit-surges-53-to-rs-58-5-billion-as-cash-reserve-hits-record-high/",
+       "date": "2026-10-30"
+      }
+     ]
+    },
+    {
+     "type": "fact",
+     "text": "FY26 EPS Rs56.35; total FY26 dividend Rs17.",
+     "sources": [
+      {
+       "title": "The Nation: OGDC posts record Rs242.4b profit",
+       "url": "https://www.nation.com.pk/05-Sep-2026/ogdc-posts-record-rs242-4b-profit-declares-highest-ever-annual-dividend",
+       "date": "2026-09-05"
+      },
+      {
+       "title": "Bloom Pakistan: OGDC annual dividend reaches Rs17",
+       "url": "https://bloompakistan.com/ogdc-posts-massive-215-surge-in-quarterly-dividend/",
+       "date": "2026-09-04"
+      }
+     ]
+    },
+    {
+     "type": "fact",
+     "text": "Price Rs310.02 on 27 Nov, trailing P/E 5.08 (PSX).",
+     "sources": [
+      {
+       "title": "PSX Data Portal: OGDC quote",
+       "url": "https://dps.psx.com.pk/company/OGDC",
+       "date": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "FY26 dividends equal a 5.48% yield at that price, paying out ~30% of profit, so there is room to keep paying. High oil prices (Brent around $96) support revenue.",
+     "sources": [
+      {
+       "title": "Oil & Gas Middle East: Iran says two tankers hit mines; Brent $96.37",
+       "url": "https://www.oilandgasmiddleeast.com/news/hormuz-iran-says-2-ships-hit-mines",
+       "date": "2026-11-27"
+      },
+      {
+       "title": "CNBC: Brent trades near month's high as Mideast conflict threatens supply",
+       "url": "https://www.cnbc.com/amp/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
+       "date": "2026-11-27"
+      }
+     ]
+    }
+   ],
+   "against": [
+    {
+     "type": "fact",
+     "text": "Trade receivables were still about Rs595bn after Q1, even with 99% collections (government-linked circular debt).",
+     "sources": [
+      {
+       "title": "ProPakistani: OGDC profit surges 53%, cash reserve record high",
+       "url": "https://propakistani.pk/2026/10/30/ogdc-profit-surges-53-to-rs-58-5-billion-as-cash-reserve-hits-record-high/",
+       "date": "2026-10-30"
+      }
+     ]
+    },
+    {
+     "type": "fact",
+     "text": "Brent dipped to about $89 on 24 Nov before rebounding on new attacks.",
+     "sources": [
+      {
+       "title": "Oil & Gas Middle East: Iran says two tankers hit mines; Brent $96.37",
+       "url": "https://www.oilandgasmiddleeast.com/news/hormuz-iran-says-2-ships-hit-mines",
+       "date": "2026-11-27"
+      },
+      {
+       "title": "CNBC: Oil settles up $2 as traders weigh continued Hormuz ship attacks",
+       "url": "https://www.cnbc.com/2026/11/24/oil-wti-brent-hormuz-supply.html",
+       "date": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "A ceasefire could cut oil prices — and OGDC's earnings — quickly.",
+     "sources": []
+    },
+    {
+     "type": "analysis",
+     "text": "Government-controlled company: pricing and payout decisions can be political.",
+     "sources": []
+    }
+   ],
+   "rule": "Keep below ~5% of your total portfolio."
+  },
+  {
+   "id": "L-FFC",
+   "horizon": "long",
+   "asset": "stock",
+   "ticker": "FFC",
+   "name": "Fauji Fertilizer Co.",
+   "action": "consider-small",
+   "risk": "medium",
+   "confidence": "medium",
+   "time": "1–3 years",
+   "price_at_call": 572.61,
+   "price_date": "2026-11-26",
+   "thesis": [
+    {
+     "type": "fact",
+     "text": "Paid Rs50/share over 12 months — a 8.73% yield at Rs572.61 (26 Nov); P/E 9.0.",
+     "sources": [
+      {
+       "title": "PSX Terminal: FFC share price",
+       "url": "https://psxterminal.com/symbol/FFC",
+       "date": "2026-11-26"
+      }
+     ]
+    },
+    {
+     "type": "fact",
+     "text": "FFC's October urea sales rose 54% YoY to 257,000 tons; it sold about half of Pakistan's urea in Jan–Sep 2026.",
+     "sources": [
+      {
+       "title": "Investify (Mettis): Urea offtakes up 39% YoY in Oct",
+       "url": "https://www.investify.pk/news/100000160103/urea-offtakes-skyrocket-39-yoy-in-oct",
+       "date": "2026-11-04"
+      },
+      {
+       "title": "Profit: CCP clears Fatima Fertilizer's Agritech acquisition",
+       "url": "https://profit.pakistantoday.com.pk/2026/10/06/ccp-clears-fatima-fertilizers-agritech-share-acquisition",
+       "date": "2026-10-06"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "Trades 16.41% below its 52-week high while volumes recover.",
+     "sources": [
+      {
+       "title": "PSX Terminal: FFC share price",
+       "url": "https://psxterminal.com/symbol/FFC",
+       "date": "2026-11-26"
+      }
+     ]
+    }
+   ],
+   "against": [
+    {
+     "type": "fact",
+     "text": "The competition regulator has previously flagged parallel urea pricing and subsidised feedstock gas.",
+     "sources": [
+      {
+       "title": "Profit: CCP clears Fatima Fertilizer's Agritech acquisition",
+       "url": "https://profit.pakistantoday.com.pk/2026/10/06/ccp-clears-fatima-fertilizers-agritech-share-acquisition",
+       "date": "2026-10-06"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "Pays out ~78% of profit — little cushion if gas prices or subsidies change.",
+     "sources": []
+    },
+    {
+     "type": "analysis",
+     "text": "It is already the largest KMI-30 weight, so an index fund gives you plenty of it.",
+     "sources": []
+    }
+   ],
+   "rule": "Keep below ~5% of your total portfolio."
+  },
+  {
+   "id": "L-MEBL",
+   "horizon": "long",
+   "asset": "stock",
+   "ticker": "MEBL",
+   "name": "Meezan Bank",
+   "action": "watch",
+   "risk": "medium",
+   "confidence": "low",
+   "time": "—",
+   "thesis": [
+    {
+     "type": "fact",
+     "text": "Among the biggest drags on the KSE-100 on Friday (about −48 points).",
+     "sources": [
+      {
+       "title": "Mettis Global: PSX Closing Bell, Red Takes a Bow",
+       "url": "https://mettisglobal.news/PSX-Closing-Bell-Red-Takes-a-Bow-65299",
+       "date": "2026-11-27"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "Today's price and valuation figures for MEBL did not match between sources, so we make no call until they can be confirmed.",
+     "sources": []
+    }
+   ],
+   "against": []
+  },
+  {
+   "id": "L-GOLD",
+   "horizon": "long",
+   "asset": "gold",
+   "name": "Gold — small hedge, bought in steps",
+   "action": "consider-gradually",
+   "risk": "medium",
+   "confidence": "medium",
+   "time": "Long term",
+   "thesis": [
+    {
+     "type": "fact",
+     "text": "APGJSA rate Rs390,136/tola on 27 Nov, up Rs11,500 as world gold rose to $3,676/oz.",
+     "sources": [
+      {
+       "title": "Investify (Business Recorder): Gold rate Rs390,136 per tola",
+       "url": "https://www.investify.pk/news/100000163094/gold-rate-in-pakistan-today-friday-27-november-rs390-136-per-tola",
+       "date": "2026-11-27"
+      },
+      {
+       "title": "Investify (Business Recorder): Gold price jumps Rs11,500 per tola",
+       "url": "https://www.investify.pk/news/100000163093/gold-price-in-pakistan-jumps-rs11-500-per-tola",
+       "date": "2026-11-27"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "Protects against rupee weakness and geopolitical shocks — useful as 5–10% of a portfolio, not more.",
+     "sources": []
+    }
+   ],
+   "against": [
+    {
+     "type": "analysis",
+     "text": "Up 3.04% in a single day: chasing spikes is risky.",
+     "sources": []
+    },
+    {
+     "type": "fact",
+     "text": "Prices differ by source (Rs390,136 official vs Rs395,500 on the Karachi board), and dealers charge a buy/sell gap.",
+     "sources": [
+      {
+       "title": "Investify (Business Recorder): Gold rate Rs390,136 per tola",
+       "url": "https://www.investify.pk/news/100000163094/gold-rate-in-pakistan-today-friday-27-november-rs390-136-per-tola",
+       "date": "2026-11-27"
+      },
+      {
+       "title": "Investify: Gold rate in Karachi today (Sarafa board)",
+       "url": "https://www.investify.pk/gold-rate-in-karachi",
+       "date": "2026-11-27"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S-NONE",
+   "horizon": "short",
+   "asset": "none",
+   "name": "No short-term trade this week",
+   "action": "none",
+   "risk": "—",
+   "confidence": "high",
+   "time": "Until 14 Dec",
+   "thesis": [
+    {
+     "type": "fact",
+     "text": "Two big events are close: November CPI (brokers expect 9.3–10%) and the SBP rate decision on 14 Dec.",
+     "sources": [
+      {
+       "title": "Minute Mirror: November inflation projected to hit 9.8%",
+       "url": "https://minutemirror.com.pk/november-inflation-projected-to-hit-9-8-as-food-prices-surge-665318/",
+       "date": "2026-11-25"
+      },
+      {
+       "title": "Trade Chronicle: Inflation likely to rise to 9.3pc in Nov (AHL)",
+       "url": "https://tradechronicle.com/inflation-likely-to-rise-to-9-3pc-in-nov-on-food-housing-costs-ahl-research/",
+       "date": "2026-11-26"
+      },
+      {
+       "title": "State Bank of Pakistan: MPC advance calendar",
+       "url": "https://www.sbp.org.pk/our-operations/monetary-policy/monetary-policy",
+       "date": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "type": "fact",
+     "text": "Analysts expect the market to stay range-bound and volatile amid geopolitical uncertainty and rising oil.",
+     "sources": [
+      {
+       "title": "Dawn: Profit-taking drags PSX below 178,000",
+       "url": "https://www.dawn.com/news/2047544/profit-taking-drags-psx-below-178000",
+       "date": "2026-11-28"
+      }
+     ]
+    },
+    {
+     "type": "analysis",
+     "text": "Without reliable daily price history we will not invent entry, target or stop levels. A short-term call needs those.",
+     "sources": []
+    }
+   ],
+   "against": []
+  }
+ ],
+ "risks": [
+  {
+   "title": "Middle East / Strait of Hormuz escalation",
+   "severity": "high",
+   "affects": [
+    "Whole market",
+    "Inflation",
+    "OMCs"
+   ],
+   "positive_for": [
+    "OGDC",
+    "PPL",
+    "MARI",
+    "Gold"
+   ],
+   "detail": "Tanker attacks and strikes on Saudi energy infrastructure pushed Brent near this month's high; higher oil feeds Pakistan's inflation and import bill.",
+   "sources": [
+    {
+     "title": "CNBC: Brent trades near month's high as Mideast conflict threatens supply",
+     "url": "https://www.cnbc.com/amp/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Oil & Gas Middle East: Iran says two tankers hit mines; Brent $96.37",
+     "url": "https://www.oilandgasmiddleeast.com/news/hormuz-iran-says-2-ships-hit-mines",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Dawn: Profit-taking drags PSX below 178,000",
+     "url": "https://www.dawn.com/news/2047544/profit-taking-drags-psx-below-178000",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "title": "More rate hikes possible on 14 Dec",
+   "severity": "medium",
+   "affects": [
+    "Cement",
+    "Autos",
+    "Leveraged companies"
+   ],
+   "positive_for": [
+    "Sukuk",
+    "Sarwa accounts",
+    "Money market funds"
+   ],
+   "detail": "SBP raised to 12% citing oil and the Middle East; inflation (9.6%) is still above its 5–7% target.",
+   "sources": [
+    {
+     "title": "Express Tribune: SBP hikes policy rate to 12% on Middle East risks",
+     "url": "https://tribune.com.pk/story/2636968/sbp-raises-policy-rate-by-50bps-to-12",
+     "date": "2026-10-26"
+    },
+    {
+     "title": "Trading Economics: Pakistan inflation eases for 3rd month",
+     "url": "https://tradingeconomics.com/pakistan/inflation-cpi/news/597277",
+     "date": "2026-11-02"
+    },
+    {
+     "title": "State Bank of Pakistan: MPC advance calendar",
+     "url": "https://www.sbp.org.pk/our-operations/monetary-policy/monetary-policy",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "title": "Short-term overheating",
+   "severity": "medium",
+   "affects": [
+    "KMI-30"
+   ],
+   "detail": "The PSX gained 7.3% in November up to 25 Nov; Friday saw profit-taking in cement, banks and E&Ps.",
+   "sources": [
+    {
+     "title": "Business Recorder: KSE-100 falls nearly 400 points",
+     "url": "https://www.brecorder.com/news/40451001/psx-kse-100-falls-nearly-400-points-on-volatile-trading",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Mettis Global: PSX Closing Bell, Red Takes a Bow",
+     "url": "https://mettisglobal.news/PSX-Closing-Bell-Red-Takes-a-Bow-65299",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "title": "Circular debt in energy",
+   "severity": "medium",
+   "affects": [
+    "OGDC",
+    "PPL",
+    "MARI",
+    "SNGP",
+    "SSGC"
+   ],
+   "detail": "OGDC still carries about Rs595bn of receivables even after 99% collections in Q1.",
+   "sources": [
+    {
+     "title": "ProPakistani: OGDC profit surges 53%, cash reserve record high",
+     "url": "https://propakistani.pk/2026/10/30/ogdc-profit-surges-53-to-rs-58-5-billion-as-cash-reserve-hits-record-high/",
+     "date": "2026-10-30"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-11-27",
+   "title": "KSE-100 slips 0.22% to 177,664 on profit-taking",
+   "impact": "mixed",
+   "tickers": [
+    "LUCK",
+    "ENGROH",
+    "MEBL",
+    "MARI",
+    "PSO"
+   ],
+   "sectors": [
+    "Cement",
+    "Banks",
+    "E&P"
+   ],
+   "reaction": "Banks (−147 pts) and cement (−138 pts) dragged; fertilizer (+70 pts) and tech (+46 pts) supported.",
+   "sources": [
+    {
+     "title": "Mettis Global: PSX Closing Bell, Red Takes a Bow",
+     "url": "https://mettisglobal.news/PSX-Closing-Bell-Red-Takes-a-Bow-65299",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Express Tribune: PSX sheds 397 points amid profit-taking",
+     "url": "https://tribune.com.pk/story/2642672/psx-sheds-397-points-amid-profit-taking",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Gold jumps Rs11,500 per tola to Rs390,136",
+   "impact": "positive",
+   "tickers": [
+    "Gold"
+   ],
+   "sectors": [
+    "Gold"
+   ],
+   "reaction": "World gold rose about $115 to $3,676/oz.",
+   "sources": [
+    {
+     "title": "Investify (Business Recorder): Gold price jumps Rs11,500 per tola",
+     "url": "https://www.investify.pk/news/100000163093/gold-price-in-pakistan-jumps-rs11-500-per-tola",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Daily Pakistan: Per tola gold rate jumps to Rs390,136",
+     "url": "https://en.dailypakistan.com.pk/27-Nov-2026/per-tola-gold-rate-in-pakistan-jumps-to-rs390136-check-new-rate-list",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "title": "Brent near month's high after Hormuz tanker attacks",
+   "impact": "positive",
+   "tickers": [
+    "OGDC",
+    "PPL",
+    "MARI"
+   ],
+   "sectors": [
+    "E&P"
+   ],
+   "reaction": "Positive for oil producers' revenue; negative for inflation and the import bill.",
+   "sources": [
+    {
+     "title": "CNBC: Brent trades near month's high as Mideast conflict threatens supply",
+     "url": "https://www.cnbc.com/amp/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Oil & Gas Middle East: Iran says two tankers hit mines; Brent $96.37",
+     "url": "https://www.oilandgasmiddleeast.com/news/hormuz-iran-says-2-ships-hit-mines",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "title": "Weekly SPI inflation eases to 9.49%",
+   "impact": "positive",
+   "tickers": [],
+   "sectors": [
+    "Whole market",
+    "Fixed income"
+   ],
+   "reaction": "Second weekly fall; eases pressure on the State Bank.",
+   "sources": [
+    {
+     "title": "Express Tribune: SPI inflation moderates to single digits",
+     "url": "https://tribune.com.pk/story/2642703/spi-inflation-moderates-to-single-digits",
+     "date": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Brokers expect November CPI at 9.3%–10%",
+   "impact": "mixed",
+   "tickers": [],
+   "sectors": [
+    "Whole market"
+   ],
+   "reaction": "Near October's 9.6% — unlikely to trigger a rate cut on 14 Dec.",
+   "sources": [
+    {
+     "title": "Minute Mirror: November inflation projected to hit 9.8%",
+     "url": "https://minutemirror.com.pk/november-inflation-projected-to-hit-9-8-as-food-prices-surge-665318/",
+     "date": "2026-11-25"
+    },
+    {
+     "title": "Trade Chronicle: Inflation likely to rise to 9.3pc in Nov (AHL)",
+     "url": "https://tradechronicle.com/inflation-likely-to-rise-to-9-3pc-in-nov-on-food-housing-costs-ahl-research/",
+     "date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "title": "National Savings raises Sarwa Islamic Savings to 12.04%",
+   "impact": "positive",
+   "tickers": [
+    "Sarwa"
+   ],
+   "sectors": [
+    "Fixed income"
+   ],
+   "reaction": "Safe Shariah returns now above inflation.",
+   "sources": [
+    {
+     "title": "ProPakistani: New profit rates for National Savings schemes",
+     "url": "https://propakistani.pk/2026/11/18/new-profit-rates-announced-for-several-national-savings-schemes/",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "Minute Mirror: National Savings revises profit rates",
+     "url": "https://minutemirror.com.pk/national-savings-revises-profit-rates-on-multiple-savings-schemes-662172/",
+     "date": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "title": "Ijarah Sukuk 1-year clears at 12.43%",
+   "impact": "neutral",
+   "tickers": [
+    "GIS"
+   ],
+   "sectors": [
+    "Fixed income"
+   ],
+   "reaction": "Yield fell from 12.8955% at the 28 Oct auction.",
+   "sources": [
+    {
+     "title": "Pakera: Ijara Sukuk auction result 11 November 2026",
+     "url": "https://pakera.pk/gop-ijara-sukuk-auction-result-11-november-2026-cut-off-yields/",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "ProPakistani: Latest PSX Sukuk auction falls short of target",
+     "url": "https://propakistani.pk/2026/11/12/latest-psx-sukuk-auction-falls-short-of-govt-target/",
+     "date": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Urea sales up 39% YoY in October; FFC +54%",
+   "impact": "positive",
+   "tickers": [
+    "FFC",
+    "EFERT"
+   ],
+   "sectors": [
+    "Fertilizer"
+   ],
+   "reaction": "Fertilizer was among the sectors supporting the index this week.",
+   "sources": [
+    {
+     "title": "Investify (Mettis): Urea offtakes up 39% YoY in Oct",
+     "url": "https://www.investify.pk/news/100000160103/urea-offtakes-skyrocket-39-yoy-in-oct",
+     "date": "2026-11-04"
+    },
+    {
+     "title": "Mettis Global: PSX Closing Bell, Red Takes a Bow",
+     "url": "https://mettisglobal.news/PSX-Closing-Bell-Red-Takes-a-Bow-65299",
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "title": "OGDC Q1 profit +53%, record Rs5 first-quarter dividend",
+   "impact": "positive",
+   "tickers": [
+    "OGDC"
+   ],
+   "sectors": [
+    "E&P"
+   ],
+   "reaction": "Higher production and prices; collections improved to 99%.",
+   "sources": [
+    {
+     "title": "Business Recorder: OGDCL profit surges 53% in September quarter",
+     "url": "https://www.brecorder.com/news/40446675/ogdcl-profit-surges-53-to-rs585bn-in-september-quarter",
+     "date": "2026-10-30"
+    },
+    {
+     "title": "ProPakistani: OGDC profit surges 53%, cash reserve record high",
+     "url": "https://propakistani.pk/2026/10/30/ogdc-profit-surges-53-to-rs-58-5-billion-as-cash-reserve-hits-record-high/",
+     "date": "2026-10-30"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "date": "Early Dec 2026",
+   "title": "November CPI release",
+   "sources": [
+    {
+     "title": "Minute Mirror: November inflation projected to hit 9.8%",
+     "url": "https://minutemirror.com.pk/november-inflation-projected-to-hit-9-8-as-food-prices-surge-665318/",
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "SBP monetary policy decision",
+   "sources": [
+    {
+     "title": "State Bank of Pakistan: MPC advance calendar",
+     "url": "https://www.sbp.org.pk/our-operations/monetary-policy/monetary-policy",
+     "date": "2026-11-28"
+    }
+   ]
+  }
+ ],
+ "calls_log": [
+  {
+   "date": "2026-11-28",
+   "id": "L-OGDC",
+   "ticker": "OGDC",
+   "action": "consider-small",
+   "price": 310.02,
+   "price_date": "2026-11-27"
+  },
+  {
+   "date": "2026-11-28",
+   "id": "L-FFC",
+   "ticker": "FFC",
+   "action": "consider-small",
+   "price": 572.61,
+   "price_date": "2026-11-26"
+  }
+ ],
+ "calc": {
+  "real_policy_rate": 2.4,
+  "real_sisa": 2.44,
+  "real_gis_1y": 2.83,
+  "real_mraf_1m": 0.6,
+  "kmi30_below_52w_high_pct": -4.75,
+  "gold_day_change_pct": 3.04,
+  "gold_source_gap_pct": 1.37,
+  "ogdc_fy26_div_yield": 5.48,
+  "ffc_ttm_div_yield": 8.73,
+  "ffc_below_52w_high_pct": -16.41,
+  "ffc_payout_ratio_pct": 78.24,
+  "ogdc_fy26_payout_pct": 30.17
+ },
+ "data_quality": [
+  "PSX data-portal constituent table returned inconsistent prices on two reads; it was excluded.",
+  "Independent check removed or corrected: KMI-30 1-year return, OGDC receivables, MEBL and PPL prices, Brent wording, CPI forecast range.",
+  "Returns shown are before tax.",
+  "Mutual fund data from MUFAP could not be fetched; fund figures come from fund pages and the fund manager's report.",
+  "Gold: official APGJSA rate used; dealer board prices differ.",
+  "USD/PKR and Brent marked unverified (single source)."
+ ]
+}
