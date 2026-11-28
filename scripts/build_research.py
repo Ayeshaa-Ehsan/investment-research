@@ -57,6 +57,16 @@ S = {  # sources: id -> (title, url, published/as-of date)
  "hw_mmf":     ("HalalWallet: Islamic money market funds in Pakistan (2026)", "https://www.halalwallet.pk/blog/islamic-money-market-funds-pakistan-2026", "2026"),
  "hw_mif":     ("HalalWallet: Al Meezan Investments review", "https://www.halalwallet.pk/providers/al-meezan", "2026"),
  "ogme_oil":   ("Oil & Gas Middle East: Iran says two tankers hit mines; Brent $96.37", "https://www.oilandgasmiddleeast.com/news/hormuz-iran-says-2-ships-hit-mines", "2026-11-27"),
+ "alm":        ("Al Meezan Investments: fund prices (incl. KSE Meezan Index Fund)", "https://www.almeezangroup.com/", "2026-11-27"),
+ "sisa_min":   ("BOL News: Sarwa Islamic Savings Account launched (Rs100 minimum)", "https://www.bolnews.com/business/2022/08/national-savings-launch-investment-in-compliance-with-shariah/amp", "2022-08-09"),
+ "nss_centres":("Dawn: National Savings to launch Shariah-compliant schemes", "https://www.dawn.com/news/amp/1703657", "2022-08-01"),
+ "hw_funds":   ("HalalWallet: Best halal mutual funds in Pakistan (2026)", "https://www.halalwallet.pk/blog/best-halal-mutual-funds-pakistan-2026", "2026-08"),
+ "hw_invest":  ("HalalWallet: Halal investing in Pakistan", "https://www.halalwallet.pk/investing", "2026"),
+ "mb_am":      ("Meezan Bank: Asset Management fund returns", "https://www.meezanbank.com/asset-management/", "2026-09-30"),
+ "alm_mif":    ("Al Meezan: Meezan Islamic Fund performance", "https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-islamic-fund/", "2026-11"),
+ "alm_kmif":   ("Al Meezan: KSE Meezan Index Fund facts", "https://www.almeezangroup.com/regular-investor/mutual-funds/kse-meezan-index-fund/", "2026-11"),
+ "sar_kmif":   ("Sarmaaya: KSE Meezan Index Fund costs", "https://sarmaaya.pk/mutual-funds/a0aac2a4-0ec4-4718-b2e5-4580f5cd8ddd", "2026"),
+ "mufap_perf": ("MUFAP: NAV returns performance summary", "https://www.mufap.com.pk/Industry/IndustryStatDaily?tab=1", "2026-11-26"),
  "nss_jan":    ("The Asian Mirror: CDNS updates profit rates (Jan 2026)", "https://theasianmirror.com/top-stories/76342/cdns-updates-profit-rates-for-defence-behbood-and-sarwa-savings-schemes/", "2026-01-05"),
 }
 def src(*ids):
@@ -249,6 +259,111 @@ data = {
   "USD/PKR and Brent marked unverified (single source).",
  ],
 }
+
+data["beginner"] = {
+ "headline": "Build your safe savings first. Add to shares slowly, a little each month.",
+ "mood": "careful",
+ "mood_text": "Market mood: careful — a time to save, not to take big risks",
+ "takeaways": [
+  {"icon": "piggy-bank", "text": f"Safe Islamic savings now pay about {sisa:.0f}% a year — a bit more than prices are rising ({cpi_oct:.1f}%).",
+   "means": f"Rs100,000 kept here grows to about Rs{100000*(1+sisa/100):,.0f} in a year before tax, so your money keeps its value.", "sources": src("nss_rates", "mettis_cpi")},
+  {"icon": "trending-up", "text": "Pakistani Shariah shares rose strongly in November and look cheap, but they can drop suddenly.",
+   "means": "Put only a small part of your money in shares, and add a little every month instead of all at once.", "sources": src("br_close", "akd_pe")},
+  {"icon": "circle-alert", "text": "War in the Middle East is keeping oil expensive, and the State Bank raised rates in October.",
+   "means": "Prices of everyday goods may stay high. Another rate decision comes on 14 December — no need to rush.", "sources": src("cnbc_oil", "sbp_mp", "sbp_cal")},
+  {"icon": "gem", "text": f"Gold jumped about {calc['gold_day_change_pct']:.0f}% in one day on Friday.",
+   "means": "Gold is good protection, but don't buy a lot right after a big jump. Buy small amounts over time.", "sources": src("inv_gold", "inv_gold_intl")},
+ ],
+ "buckets": [
+  {"key": "safety", "name": "Safety net", "icon": "shield", "color": "#5ee0ff",
+   "what": "Money for emergencies — job loss, illness, repairs. Aim for 3 to 6 months of your expenses.",
+   "rule": "Fill this first. Until it is full, all your investing money goes here.",
+   "risk": 1, "return_pct": sisa,
+   "pick": "Sarwa Islamic Savings Account (National Savings)",
+   "why": "Run by the government, Shariah-compliant, and you can withdraw any time.",
+   "how": ["Take your CNIC to any National Savings centre.", "Ask to open a Sarwa Islamic Savings Account (SISA) — the minimum is just Rs100.", "Deposit every month; profit is paid monthly."],
+   "sources": src("nss_rates", "nss_shariah", "sisa_min", "nss_centres")},
+  {"key": "safe", "name": "Safe savings", "icon": "piggy-bank", "color": "#5be38a", "share": 0.65,
+   "what": "The biggest part of your investments. Low risk, steady profit that beats rising prices a little.",
+   "risk": 1, "return_pct": sita1,
+   "pick": "Sarwa Islamic Term Account (1 year) — or keep adding to your Sarwa savings account",
+   "why": f"About {sita1}% a year from the government, Shariah-compliant. The 1-year account locks money for a year.",
+   "how": ["At the same National Savings centre, ask for a Sarwa Islamic Term Account (1 year).", "Only lock money you won't need for a year.", "Later, when you open a broker account, government Ijarah Sukuk are another safe option (from Rs5,000)."],
+   "sources": src("nss_rates2", "gis_retail")},
+  {"key": "growth", "name": "Growth", "icon": "trending-up", "color": "#b28cff", "share": 0.25,
+   "what": "Shares of Shariah-approved Pakistani companies. Can grow much more over years — but can also fall 20% or more in a bad year.",
+   "risk": 3, "return_pct": None,
+   "pick": "A KMI-30 index fund, e.g. KSE Meezan Index Fund",
+   "why": "One fund spreads your money across the 30 biggest Shariah-approved companies, so one company's bad news can't hurt you much.",
+   "how": ["Open an account with an Islamic fund company such as Al Meezan (online or at a Meezan Bank branch).", "Choose the KSE Meezan Index Fund; check the yearly fee and minimum before you invest.", "Invest a fixed amount every month and leave it for at least 3 years."],
+   "sources": src("alm", "kmi_cap")},
+  {"key": "gold", "name": "Gold", "icon": "gem", "color": "#ffcf5c", "share": 0.10,
+   "what": "Protection when the rupee weakens or the world gets scary.",
+   "risk": 2, "return_pct": None,
+   "pick": "Small pieces of 24K gold from a trusted jeweller",
+   "why": f"Today's official rate is about Rs{gold_apgjsa:,.0f} per tola. Buying small amounts over time evens out the price swings.",
+   "how": ["Buy from a well-known jeweller and keep the receipt.", "Ask what price they would buy it back at — the gap is your cost.", "Don't buy right after a big price jump."],
+   "sources": src("inv_gold", "inv_gold_k")},
+ ],
+ "stocks": {
+  "intro": "Only once your safety net is full and you are comfortable with the index fund. Keep each company under 5% of everything you own.",
+  "picks": [
+   {"ticker": "OGDC", "name": "Oil & Gas Development Company", "icon": "fuel", "simple": "Pakistan's biggest oil and gas producer. Profits jumped 53% last quarter and it pays a good dividend (a share of profit paid to owners).", "risk_simple": "If oil prices fall — for example after a ceasefire — its profit falls too. The government also owes it a lot of money.", "sources": src("br_ogdc", "pp_ogdc")},
+   {"ticker": "FFC", "name": "Fauji Fertilizer", "icon": "sprout", "simple": f"Sells about half of Pakistan's urea fertilizer. Over the last year it paid out about {calc['ffc_ttm_div_yield']:.0f}% of its share price as dividends.", "risk_simple": "Depends on cheap government gas; if that changes, profits drop.", "sources": src("psxt_ffc", "urea_oct", "ccp_urea")},
+  ]},
+ "avoid": [
+  {"text": "Short-term trading (buying and selling within days). Even professionals lose money at it, and it's not suitable for beginners.", "sources": []},
+  {"text": "Borrowing to invest, or anything promising guaranteed high returns — these are how people lose everything.", "sources": []},
+  {"text": "Putting all your money in one company or in gold alone.", "sources": []},
+ ],
+ "next_check": "14 December 2026 — State Bank rate decision",
+}
+
+OPT = {
+ "safety": [
+  {"name": "Sarwa Islamic Savings Account", "kind": "Government savings", "return_pct": sisa, "return_text": f"{sisa}% a year (expected)", "risk": 1, "access": "Withdraw any time", "min": "Rs100", "fee": "None", "where": "Any National Savings centre", "best": True,
+   "warn": "The rate is changed often by the government; profit is taxed.", "sources": src("nss_rates", "sisa_min")},
+  {"name": "Alhamra Cash Management Optimizer (MCB)", "kind": "Islamic money market fund", "return_pct": 10.37, "return_text": "10.37% last financial year", "risk": 1, "access": "Withdraw in 1–2 days", "min": "Check with fund", "fee": "0.27% a year",
+   "warn": "Not government-guaranteed. Returns change daily with market rates.", "sources": src("hw_funds")},
+  {"name": "Atlas / HBL Islamic money market funds", "kind": "Islamic money market fund", "return_pct": 10.32, "return_text": "10.32–10.45% last financial year", "risk": 1, "access": "Withdraw in 1–2 days", "min": "Check with fund", "fee": "From 0.06% a year (Atlas)",
+   "warn": "Not government-guaranteed. Compare fees — they range from 0.06% to 1.25%.", "sources": src("hw_mmf", "hw_invest")},
+  {"name": "Meezan Rozana Amdani Fund", "kind": "Islamic money market fund", "return_pct": mraf_1m, "return_text": f"about {mraf_1m}% (last month, annualised)", "risk": 1, "access": "Withdraw in 1–2 days", "min": "Rs500,000", "fee": f"{mraf_fee}% a year",
+   "warn": "High minimum (Rs500,000) and one of the higher fees in its group.", "sources": src("mraf", "hw_mif")},
+ ],
+ "safe": [
+  {"name": "Sarwa Islamic Term Account (1, 3 or 5 years)", "kind": "Government savings", "return_pct": sita1, "return_text": f"{sita1}% / {sita3}% / {sita5}% a year", "risk": 1, "access": "Locked for the term", "min": "Check at centre", "fee": "None", "where": "Any National Savings centre", "best": True,
+   "warn": "Breaking the term early usually costs you profit. Rates for new deposits change.", "sources": src("nss_rates2")},
+  {"name": "Government Ijarah Sukuk", "kind": "Islamic government bond", "return_pct": gis_1y, "return_text": f"{gis_1y}% (1-year, last auction)", "risk": 1, "access": "Sell on the stock exchange", "min": "Rs5,000", "fee": "Broker fee",
+   "warn": "Needs a stockbroker account. If you sell before maturity the price may be lower.", "sources": src("gis_auc", "gis_retail")},
+  {"name": "Meezan Islamic Income Fund", "kind": "Islamic income fund", "return_pct": 10.37, "return_text": "10.37% so far this financial year; 9.03% last year", "risk": 1, "access": "Withdraw in a few days", "min": "Check with fund", "fee": "Check with fund",
+   "warn": "Invests in Islamic bonds of companies too, so it is a little riskier than government savings.", "sources": src("alm", "mb_am")},
+ ],
+ "growth": [
+  {"name": "KSE Meezan Index Fund", "kind": "Index fund (KMI-30)", "return_pct": None, "return_text": "+38.09% last year, but −10.69% in FY22", "risk": 3, "access": "Withdraw in a few days", "min": "Rs5,000 (then Rs1,000)", "fee": "0.75% a year + up to 2% entry fee", "best": True,
+   "warn": "Follows the share market up AND down. Can lose money for a whole year or more.", "sources": src("mb_am", "alm_kmif", "sar_kmif")},
+  {"name": "Alhamra Islamic Stock Fund (MCB)", "kind": "Islamic stock fund (managed)", "return_pct": None, "return_text": "+33.84% last year", "risk": 3, "access": "Withdraw in a few days", "min": "Check with fund", "fee": "Check with fund (managed stock funds often charge ~3% a year)",
+   "warn": "Managed funds charge more and last year still did worse than the simple index.", "sources": src("hw_funds", "hw_invest")},
+  {"name": "Meezan Islamic Fund", "kind": "Islamic stock fund (managed)", "return_pct": None, "return_text": "+33.22% last year; −17.1% and −24.3% in FY18–FY19", "risk": 3, "access": "Withdraw in a few days", "min": "Check with fund", "fee": "3% a year + 2% entry fee",
+   "warn": "Highest fees. Two bad years in a row turned Rs100,000 into about Rs62,800.", "sources": src("alm_mif", "hw_mif")},
+  {"name": "Single companies (e.g. OGDC, FFC)", "kind": "Shares", "return_pct": None, "return_text": "No fixed return", "risk": 3, "access": "Sell on the stock exchange", "min": "Price of a few shares", "fee": "Broker fee",
+   "warn": "Most risky: one company's bad news can drop it 30%+. Max 5% of your money in any one company.", "sources": src("br_ogdc", "psxt_ffc")},
+ ],
+ "gold": [
+  {"name": "24K gold from a trusted jeweller", "kind": "Physical gold", "return_pct": None, "return_text": f"Rs{gold_apgjsa:,.0f} per tola today", "risk": 2, "access": "Sell to a jeweller", "min": "A few grams", "fee": "Buy/sell gap",
+   "warn": "Prices swing with world markets and the rupee. Keep receipts; store safely.", "sources": src("inv_gold", "inv_gold_k"), "best": True},
+ ],
+}
+mif_two_bad = round(100000*(1-0.171)*(1-0.243))
+for b in data["beginner"]["buckets"]:
+    b["options"] = OPT[b["key"]]
+data["beginner"]["worst_year"] = {"pct": 24.3, "text": "The biggest Islamic stock fund lost 24.3% in FY19 (after losing 17.1% in FY18).", "two_year_100k": mif_two_bad, "sources": src("alm_mif")}
+data["beginner"]["profiles"] = {
+ "very":       {"name": "Very careful", "split": {"safe": .75, "growth": .15, "gold": .10}, "for": "You'd panic if your money dropped. Protecting it matters most."},
+ "cautious":   {"name": "Careful", "split": {"safe": .65, "growth": .25, "gold": .10}, "for": "You can wait out a bad year but don't want big swings."},
+ "balanced":   {"name": "Balanced", "split": {"safe": .50, "growth": .40, "gold": .10}, "for": "You can leave money for 3+ years and stay calm through drops."},
+ "adventurous":{"name": "Adventurous", "split": {"safe": .30, "growth": .60, "gold": .10}, "for": "You won't need this money for 5+ years and accept big losses for bigger growth."},
+}
+
 for i in data["ideas"]:
     if i.get("price_at_call"):
         data["calls_log"].append({"date": RUN_DATE, "id": i["id"], "ticker": i.get("ticker"), "action": i["action"], "price": i["price_at_call"], "price_date": i["price_date"]})

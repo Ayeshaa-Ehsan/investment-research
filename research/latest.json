@@ -1405,5 +1405,611 @@
   "Mutual fund data from MUFAP could not be fetched; fund figures come from fund pages and the fund manager's report.",
   "Gold: official APGJSA rate used; dealer board prices differ.",
   "USD/PKR and Brent marked unverified (single source)."
- ]
+ ],
+ "beginner": {
+  "headline": "Build your safe savings first. Add to shares slowly, a little each month.",
+  "mood": "careful",
+  "mood_text": "Market mood: careful — a time to save, not to take big risks",
+  "takeaways": [
+   {
+    "icon": "piggy-bank",
+    "text": "Safe Islamic savings now pay about 12% a year — a bit more than prices are rising (9.6%).",
+    "means": "Rs100,000 kept here grows to about Rs112,040 in a year before tax, so your money keeps its value.",
+    "sources": [
+     {
+      "title": "ProPakistani: New profit rates for National Savings schemes",
+      "url": "https://propakistani.pk/2026/11/18/new-profit-rates-announced-for-several-national-savings-schemes/",
+      "date": "2026-11-18"
+     },
+     {
+      "title": "Mettis Global: October inflation falls to 9.6%",
+      "url": "https://mettisglobal.news/October-inflation-falls-to-64719",
+      "date": "2026-11-02"
+     }
+    ]
+   },
+   {
+    "icon": "trending-up",
+    "text": "Pakistani Shariah shares rose strongly in November and look cheap, but they can drop suddenly.",
+    "means": "Put only a small part of your money in shares, and add a little every month instead of all at once.",
+    "sources": [
+     {
+      "title": "Business Recorder: KSE-100 falls nearly 400 points",
+      "url": "https://www.brecorder.com/news/40451001/psx-kse-100-falls-nearly-400-points-on-volatile-trading",
+      "date": "2026-11-27"
+     },
+     {
+      "title": "Eurasia Review: PSX witnesses volatility but closes the week flat",
+      "url": "https://www.eurasiareview.com/21112026-psx-witnesses-volatility-but-closes-the-week-flat-oped/",
+      "date": "2026-11-21"
+     }
+    ]
+   },
+   {
+    "icon": "circle-alert",
+    "text": "War in the Middle East is keeping oil expensive, and the State Bank raised rates in October.",
+    "means": "Prices of everyday goods may stay high. Another rate decision comes on 14 December — no need to rush.",
+    "sources": [
+     {
+      "title": "CNBC: Brent trades near month's high as Mideast conflict threatens supply",
+      "url": "https://www.cnbc.com/amp/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
+      "date": "2026-11-27"
+     },
+     {
+      "title": "State Bank of Pakistan: Monetary Policy",
+      "url": "https://www.sbp.org.pk/m_policy/mp-deci-imp.asp",
+      "date": "2026-10-27"
+     },
+     {
+      "title": "State Bank of Pakistan: MPC advance calendar",
+      "url": "https://www.sbp.org.pk/our-operations/monetary-policy/monetary-policy",
+      "date": "2026-11-28"
+     }
+    ]
+   },
+   {
+    "icon": "gem",
+    "text": "Gold jumped about 3% in one day on Friday.",
+    "means": "Gold is good protection, but don't buy a lot right after a big jump. Buy small amounts over time.",
+    "sources": [
+     {
+      "title": "Investify (Business Recorder): Gold rate Rs390,136 per tola",
+      "url": "https://www.investify.pk/news/100000163094/gold-rate-in-pakistan-today-friday-27-november-rs390-136-per-tola",
+      "date": "2026-11-27"
+     },
+     {
+      "title": "Investify (Business Recorder): Gold price jumps Rs11,500 per tola",
+      "url": "https://www.investify.pk/news/100000163093/gold-price-in-pakistan-jumps-rs11-500-per-tola",
+      "date": "2026-11-27"
+     }
+    ]
+   }
+  ],
+  "buckets": [
+   {
+    "key": "safety",
+    "name": "Safety net",
+    "icon": "shield",
+    "color": "#5ee0ff",
+    "what": "Money for emergencies — job loss, illness, repairs. Aim for 3 to 6 months of your expenses.",
+    "rule": "Fill this first. Until it is full, all your investing money goes here.",
+    "risk": 1,
+    "return_pct": 12.04,
+    "pick": "Sarwa Islamic Savings Account (National Savings)",
+    "why": "Run by the government, Shariah-compliant, and you can withdraw any time.",
+    "how": [
+     "Take your CNIC to any National Savings centre.",
+     "Ask to open a Sarwa Islamic Savings Account (SISA) — the minimum is just Rs100.",
+     "Deposit every month; profit is paid monthly."
+    ],
+    "sources": [
+     {
+      "title": "ProPakistani: New profit rates for National Savings schemes",
+      "url": "https://propakistani.pk/2026/11/18/new-profit-rates-announced-for-several-national-savings-schemes/",
+      "date": "2026-11-18"
+     },
+     {
+      "title": "National Savings: Shariah compliant products (Rafa National Savings)",
+      "url": "https://savings.gov.pk/shariah-compliant-product/",
+      "date": "2026"
+     },
+     {
+      "title": "BOL News: Sarwa Islamic Savings Account launched (Rs100 minimum)",
+      "url": "https://www.bolnews.com/business/2022/08/national-savings-launch-investment-in-compliance-with-shariah/amp",
+      "date": "2022-08-09"
+     },
+     {
+      "title": "Dawn: National Savings to launch Shariah-compliant schemes",
+      "url": "https://www.dawn.com/news/amp/1703657",
+      "date": "2022-08-01"
+     }
+    ],
+    "options": [
+     {
+      "name": "Sarwa Islamic Savings Account",
+      "kind": "Government savings",
+      "return_pct": 12.04,
+      "return_text": "12.04% a year (expected)",
+      "risk": 1,
+      "access": "Withdraw any time",
+      "min": "Rs100",
+      "fee": "None",
+      "where": "Any National Savings centre",
+      "best": true,
+      "warn": "The rate is changed often by the government; profit is taxed.",
+      "sources": [
+       {
+        "title": "ProPakistani: New profit rates for National Savings schemes",
+        "url": "https://propakistani.pk/2026/11/18/new-profit-rates-announced-for-several-national-savings-schemes/",
+        "date": "2026-11-18"
+       },
+       {
+        "title": "BOL News: Sarwa Islamic Savings Account launched (Rs100 minimum)",
+        "url": "https://www.bolnews.com/business/2022/08/national-savings-launch-investment-in-compliance-with-shariah/amp",
+        "date": "2022-08-09"
+       }
+      ]
+     },
+     {
+      "name": "Alhamra Cash Management Optimizer (MCB)",
+      "kind": "Islamic money market fund",
+      "return_pct": 10.37,
+      "return_text": "10.37% last financial year",
+      "risk": 1,
+      "access": "Withdraw in 1–2 days",
+      "min": "Check with fund",
+      "fee": "0.27% a year",
+      "warn": "Not government-guaranteed. Returns change daily with market rates.",
+      "sources": [
+       {
+        "title": "HalalWallet: Best halal mutual funds in Pakistan (2026)",
+        "url": "https://www.halalwallet.pk/blog/best-halal-mutual-funds-pakistan-2026",
+        "date": "2026-08"
+       }
+      ]
+     },
+     {
+      "name": "Atlas / HBL Islamic money market funds",
+      "kind": "Islamic money market fund",
+      "return_pct": 10.32,
+      "return_text": "10.32–10.45% last financial year",
+      "risk": 1,
+      "access": "Withdraw in 1–2 days",
+      "min": "Check with fund",
+      "fee": "From 0.06% a year (Atlas)",
+      "warn": "Not government-guaranteed. Compare fees — they range from 0.06% to 1.25%.",
+      "sources": [
+       {
+        "title": "HalalWallet: Islamic money market funds in Pakistan (2026)",
+        "url": "https://www.halalwallet.pk/blog/islamic-money-market-funds-pakistan-2026",
+        "date": "2026"
+       },
+       {
+        "title": "HalalWallet: Halal investing in Pakistan",
+        "url": "https://www.halalwallet.pk/investing",
+        "date": "2026"
+       }
+      ]
+     },
+     {
+      "name": "Meezan Rozana Amdani Fund",
+      "kind": "Islamic money market fund",
+      "return_pct": 10.2,
+      "return_text": "about 10.2% (last month, annualised)",
+      "risk": 1,
+      "access": "Withdraw in 1–2 days",
+      "min": "Rs500,000",
+      "fee": "1.1% a year",
+      "warn": "High minimum (Rs500,000) and one of the higher fees in its group.",
+      "sources": [
+       {
+        "title": "Sarmaaya: Meezan Rozana Amdani Fund",
+        "url": "https://sarmaaya.pk/mutual-funds/5385b72f-44fe-4f98-bee3-0f275a05b148",
+        "date": "2026-11-26"
+       },
+       {
+        "title": "HalalWallet: Al Meezan Investments review",
+        "url": "https://www.halalwallet.pk/providers/al-meezan",
+        "date": "2026"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "safe",
+    "name": "Safe savings",
+    "icon": "piggy-bank",
+    "color": "#5be38a",
+    "share": 0.65,
+    "what": "The biggest part of your investments. Low risk, steady profit that beats rising prices a little.",
+    "risk": 1,
+    "return_pct": 12.04,
+    "pick": "Sarwa Islamic Term Account (1 year) — or keep adding to your Sarwa savings account",
+    "why": "About 12.04% a year from the government, Shariah-compliant. The 1-year account locks money for a year.",
+    "how": [
+     "At the same National Savings centre, ask for a Sarwa Islamic Term Account (1 year).",
+     "Only lock money you won't need for a year.",
+     "Later, when you open a broker account, government Ijarah Sukuk are another safe option (from Rs5,000)."
+    ],
+    "sources": [
+     {
+      "title": "Minute Mirror: National Savings revises profit rates",
+      "url": "https://minutemirror.com.pk/national-savings-revises-profit-rates-on-multiple-savings-schemes-662172/",
+      "date": "2026-11-18"
+     },
+     {
+      "title": "PSX Knowledge Center: GoP Ijarah Sukuk access",
+      "url": "https://knowledgecenter.psx.com.pk/blogs/gop-ijarah-sukuk-gis-enhancing-access-through-the-capital-market",
+      "date": "2026"
+     }
+    ],
+    "options": [
+     {
+      "name": "Sarwa Islamic Term Account (1, 3 or 5 years)",
+      "kind": "Government savings",
+      "return_pct": 12.04,
+      "return_text": "12.04% / 11.98% / 12.12% a year",
+      "risk": 1,
+      "access": "Locked for the term",
+      "min": "Check at centre",
+      "fee": "None",
+      "where": "Any National Savings centre",
+      "best": true,
+      "warn": "Breaking the term early usually costs you profit. Rates for new deposits change.",
+      "sources": [
+       {
+        "title": "Minute Mirror: National Savings revises profit rates",
+        "url": "https://minutemirror.com.pk/national-savings-revises-profit-rates-on-multiple-savings-schemes-662172/",
+        "date": "2026-11-18"
+       }
+      ]
+     },
+     {
+      "name": "Government Ijarah Sukuk",
+      "kind": "Islamic government bond",
+      "return_pct": 12.43,
+      "return_text": "12.43% (1-year, last auction)",
+      "risk": 1,
+      "access": "Sell on the stock exchange",
+      "min": "Rs5,000",
+      "fee": "Broker fee",
+      "warn": "Needs a stockbroker account. If you sell before maturity the price may be lower.",
+      "sources": [
+       {
+        "title": "ProPakistani: Latest PSX Sukuk auction falls short of target",
+        "url": "https://propakistani.pk/2026/11/12/latest-psx-sukuk-auction-falls-short-of-govt-target/",
+        "date": "2026-11-12"
+       },
+       {
+        "title": "PSX Knowledge Center: GoP Ijarah Sukuk access",
+        "url": "https://knowledgecenter.psx.com.pk/blogs/gop-ijarah-sukuk-gis-enhancing-access-through-the-capital-market",
+        "date": "2026"
+       }
+      ]
+     },
+     {
+      "name": "Meezan Islamic Income Fund",
+      "kind": "Islamic income fund",
+      "return_pct": 10.37,
+      "return_text": "10.37% so far this financial year; 9.03% last year",
+      "risk": 1,
+      "access": "Withdraw in a few days",
+      "min": "Check with fund",
+      "fee": "Check with fund",
+      "warn": "Invests in Islamic bonds of companies too, so it is a little riskier than government savings.",
+      "sources": [
+       {
+        "title": "Al Meezan Investments: fund prices (incl. KSE Meezan Index Fund)",
+        "url": "https://www.almeezangroup.com/",
+        "date": "2026-11-27"
+       },
+       {
+        "title": "Meezan Bank: Asset Management fund returns",
+        "url": "https://www.meezanbank.com/asset-management/",
+        "date": "2026-09-30"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "growth",
+    "name": "Growth",
+    "icon": "trending-up",
+    "color": "#b28cff",
+    "share": 0.25,
+    "what": "Shares of Shariah-approved Pakistani companies. Can grow much more over years — but can also fall 20% or more in a bad year.",
+    "risk": 3,
+    "return_pct": null,
+    "pick": "A KMI-30 index fund, e.g. KSE Meezan Index Fund",
+    "why": "One fund spreads your money across the 30 biggest Shariah-approved companies, so one company's bad news can't hurt you much.",
+    "how": [
+     "Open an account with an Islamic fund company such as Al Meezan (online or at a Meezan Bank branch).",
+     "Choose the KSE Meezan Index Fund; check the yearly fee and minimum before you invest.",
+     "Invest a fixed amount every month and leave it for at least 3 years."
+    ],
+    "sources": [
+     {
+      "title": "Al Meezan Investments: fund prices (incl. KSE Meezan Index Fund)",
+      "url": "https://www.almeezangroup.com/",
+      "date": "2026-11-27"
+     },
+     {
+      "title": "Capitalist.pk: KMI 30 Index",
+      "url": "https://capitalist.pk/indexes/KMI30",
+      "date": "2026-11-27"
+     }
+    ],
+    "options": [
+     {
+      "name": "KSE Meezan Index Fund",
+      "kind": "Index fund (KMI-30)",
+      "return_pct": null,
+      "return_text": "+38.09% last year, but −10.69% in FY22",
+      "risk": 3,
+      "access": "Withdraw in a few days",
+      "min": "Rs5,000 (then Rs1,000)",
+      "fee": "0.75% a year + up to 2% entry fee",
+      "best": true,
+      "warn": "Follows the share market up AND down. Can lose money for a whole year or more.",
+      "sources": [
+       {
+        "title": "Meezan Bank: Asset Management fund returns",
+        "url": "https://www.meezanbank.com/asset-management/",
+        "date": "2026-09-30"
+       },
+       {
+        "title": "Al Meezan: KSE Meezan Index Fund facts",
+        "url": "https://www.almeezangroup.com/regular-investor/mutual-funds/kse-meezan-index-fund/",
+        "date": "2026-11"
+       },
+       {
+        "title": "Sarmaaya: KSE Meezan Index Fund costs",
+        "url": "https://sarmaaya.pk/mutual-funds/a0aac2a4-0ec4-4718-b2e5-4580f5cd8ddd",
+        "date": "2026"
+       }
+      ]
+     },
+     {
+      "name": "Alhamra Islamic Stock Fund (MCB)",
+      "kind": "Islamic stock fund (managed)",
+      "return_pct": null,
+      "return_text": "+33.84% last year",
+      "risk": 3,
+      "access": "Withdraw in a few days",
+      "min": "Check with fund",
+      "fee": "Check with fund (managed stock funds often charge ~3% a year)",
+      "warn": "Managed funds charge more and last year still did worse than the simple index.",
+      "sources": [
+       {
+        "title": "HalalWallet: Best halal mutual funds in Pakistan (2026)",
+        "url": "https://www.halalwallet.pk/blog/best-halal-mutual-funds-pakistan-2026",
+        "date": "2026-08"
+       },
+       {
+        "title": "HalalWallet: Halal investing in Pakistan",
+        "url": "https://www.halalwallet.pk/investing",
+        "date": "2026"
+       }
+      ]
+     },
+     {
+      "name": "Meezan Islamic Fund",
+      "kind": "Islamic stock fund (managed)",
+      "return_pct": null,
+      "return_text": "+33.22% last year; −17.1% and −24.3% in FY18–FY19",
+      "risk": 3,
+      "access": "Withdraw in a few days",
+      "min": "Check with fund",
+      "fee": "3% a year + 2% entry fee",
+      "warn": "Highest fees. Two bad years in a row turned Rs100,000 into about Rs62,800.",
+      "sources": [
+       {
+        "title": "Al Meezan: Meezan Islamic Fund performance",
+        "url": "https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-islamic-fund/",
+        "date": "2026-11"
+       },
+       {
+        "title": "HalalWallet: Al Meezan Investments review",
+        "url": "https://www.halalwallet.pk/providers/al-meezan",
+        "date": "2026"
+       }
+      ]
+     },
+     {
+      "name": "Single companies (e.g. OGDC, FFC)",
+      "kind": "Shares",
+      "return_pct": null,
+      "return_text": "No fixed return",
+      "risk": 3,
+      "access": "Sell on the stock exchange",
+      "min": "Price of a few shares",
+      "fee": "Broker fee",
+      "warn": "Most risky: one company's bad news can drop it 30%+. Max 5% of your money in any one company.",
+      "sources": [
+       {
+        "title": "Business Recorder: OGDCL profit surges 53% in September quarter",
+        "url": "https://www.brecorder.com/news/40446675/ogdcl-profit-surges-53-to-rs585bn-in-september-quarter",
+        "date": "2026-10-30"
+       },
+       {
+        "title": "PSX Terminal: FFC share price",
+        "url": "https://psxterminal.com/symbol/FFC",
+        "date": "2026-11-26"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "gold",
+    "name": "Gold",
+    "icon": "gem",
+    "color": "#ffcf5c",
+    "share": 0.1,
+    "what": "Protection when the rupee weakens or the world gets scary.",
+    "risk": 2,
+    "return_pct": null,
+    "pick": "Small pieces of 24K gold from a trusted jeweller",
+    "why": "Today's official rate is about Rs390,136 per tola. Buying small amounts over time evens out the price swings.",
+    "how": [
+     "Buy from a well-known jeweller and keep the receipt.",
+     "Ask what price they would buy it back at — the gap is your cost.",
+     "Don't buy right after a big price jump."
+    ],
+    "sources": [
+     {
+      "title": "Investify (Business Recorder): Gold rate Rs390,136 per tola",
+      "url": "https://www.investify.pk/news/100000163094/gold-rate-in-pakistan-today-friday-27-november-rs390-136-per-tola",
+      "date": "2026-11-27"
+     },
+     {
+      "title": "Investify: Gold rate in Karachi today (Sarafa board)",
+      "url": "https://www.investify.pk/gold-rate-in-karachi",
+      "date": "2026-11-27"
+     }
+    ],
+    "options": [
+     {
+      "name": "24K gold from a trusted jeweller",
+      "kind": "Physical gold",
+      "return_pct": null,
+      "return_text": "Rs390,136 per tola today",
+      "risk": 2,
+      "access": "Sell to a jeweller",
+      "min": "A few grams",
+      "fee": "Buy/sell gap",
+      "warn": "Prices swing with world markets and the rupee. Keep receipts; store safely.",
+      "sources": [
+       {
+        "title": "Investify (Business Recorder): Gold rate Rs390,136 per tola",
+        "url": "https://www.investify.pk/news/100000163094/gold-rate-in-pakistan-today-friday-27-november-rs390-136-per-tola",
+        "date": "2026-11-27"
+       },
+       {
+        "title": "Investify: Gold rate in Karachi today (Sarafa board)",
+        "url": "https://www.investify.pk/gold-rate-in-karachi",
+        "date": "2026-11-27"
+       }
+      ],
+      "best": true
+     }
+    ]
+   }
+  ],
+  "stocks": {
+   "intro": "Only once your safety net is full and you are comfortable with the index fund. Keep each company under 5% of everything you own.",
+   "picks": [
+    {
+     "ticker": "OGDC",
+     "name": "Oil & Gas Development Company",
+     "icon": "fuel",
+     "simple": "Pakistan's biggest oil and gas producer. Profits jumped 53% last quarter and it pays a good dividend (a share of profit paid to owners).",
+     "risk_simple": "If oil prices fall — for example after a ceasefire — its profit falls too. The government also owes it a lot of money.",
+     "sources": [
+      {
+       "title": "Business Recorder: OGDCL profit surges 53% in September quarter",
+       "url": "https://www.brecorder.com/news/40446675/ogdcl-profit-surges-53-to-rs585bn-in-september-quarter",
+       "date": "2026-10-30"
+      },
+      {
+       "title": "ProPakistani: OGDC profit surges 53%, cash reserve record high",
+       "url": "https://propakistani.pk/2026/10/30/ogdc-profit-surges-53-to-rs-58-5-billion-as-cash-reserve-hits-record-high/",
+       "date": "2026-10-30"
+      }
+     ]
+    },
+    {
+     "ticker": "FFC",
+     "name": "Fauji Fertilizer",
+     "icon": "sprout",
+     "simple": "Sells about half of Pakistan's urea fertilizer. Over the last year it paid out about 9% of its share price as dividends.",
+     "risk_simple": "Depends on cheap government gas; if that changes, profits drop.",
+     "sources": [
+      {
+       "title": "PSX Terminal: FFC share price",
+       "url": "https://psxterminal.com/symbol/FFC",
+       "date": "2026-11-26"
+      },
+      {
+       "title": "Investify (Mettis): Urea offtakes up 39% YoY in Oct",
+       "url": "https://www.investify.pk/news/100000160103/urea-offtakes-skyrocket-39-yoy-in-oct",
+       "date": "2026-11-04"
+      },
+      {
+       "title": "Profit: CCP clears Fatima Fertilizer's Agritech acquisition",
+       "url": "https://profit.pakistantoday.com.pk/2026/10/06/ccp-clears-fatima-fertilizers-agritech-share-acquisition",
+       "date": "2026-10-06"
+      }
+     ]
+    }
+   ]
+  },
+  "avoid": [
+   {
+    "text": "Short-term trading (buying and selling within days). Even professionals lose money at it, and it's not suitable for beginners.",
+    "sources": []
+   },
+   {
+    "text": "Borrowing to invest, or anything promising guaranteed high returns — these are how people lose everything.",
+    "sources": []
+   },
+   {
+    "text": "Putting all your money in one company or in gold alone.",
+    "sources": []
+   }
+  ],
+  "next_check": "14 December 2026 — State Bank rate decision",
+  "worst_year": {
+   "pct": 24.3,
+   "text": "The biggest Islamic stock fund lost 24.3% in FY19 (after losing 17.1% in FY18).",
+   "two_year_100k": 62755,
+   "sources": [
+    {
+     "title": "Al Meezan: Meezan Islamic Fund performance",
+     "url": "https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-islamic-fund/",
+     "date": "2026-11"
+    }
+   ]
+  },
+  "profiles": {
+   "very": {
+    "name": "Very careful",
+    "split": {
+     "safe": 0.75,
+     "growth": 0.15,
+     "gold": 0.1
+    },
+    "for": "You'd panic if your money dropped. Protecting it matters most."
+   },
+   "cautious": {
+    "name": "Careful",
+    "split": {
+     "safe": 0.65,
+     "growth": 0.25,
+     "gold": 0.1
+    },
+    "for": "You can wait out a bad year but don't want big swings."
+   },
+   "balanced": {
+    "name": "Balanced",
+    "split": {
+     "safe": 0.5,
+     "growth": 0.4,
+     "gold": 0.1
+    },
+    "for": "You can leave money for 3+ years and stay calm through drops."
+   },
+   "adventurous": {
+    "name": "Adventurous",
+    "split": {
+     "safe": 0.3,
+     "growth": 0.6,
+     "gold": 0.1
+    },
+    "for": "You won't need this money for 5+ years and accept big losses for bigger growth."
+   }
+  }
+ }
 }
